@@ -1,0 +1,507 @@
+:root {
+  --navy: #0b2c5d;
+  --navy-2: #143f7d;
+  --gold: #c59b27;
+  --bg: #f2f4f7;
+  --paper: #ffffff;
+  --ink: #16202a;
+  --muted: #52606d;
+  --line: #d5dde6;
+  --accent-bg: #e9eff6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.55;
+}
+
+.wrap {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Felső hatósági sáv */
+.gov-bar {
+  background: #071d3d;
+  color: #dce6f2;
+  font-size: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.gov-bar .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 32px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.gov-bar strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Fejléc */
+header {
+  background: var(--paper);
+  border-bottom: 3px solid var(--navy);
+  box-shadow: 0 2px 10px rgba(11, 44, 93, 0.06);
+}
+
+.hdr-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.logo-img {
+  height: 68px;
+  width: auto;
+  max-width: 96px;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  mix-blend-mode: multiply;
+  flex-shrink: 0;
+  display: block;
+}
+
+.identity > div {
+  padding-left: 16px;
+  border-left: 1px solid var(--line);
+}
+
+.id-kicker {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.id-title {
+  font-family: "Source Serif 4", serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.15;
+}
+
+.id-sub {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.hotlines {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.hotline {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.hotline b {
+  display: block;
+  color: var(--navy);
+  font-size: 15px;
+}
+
+/* Navigációs sáv */
+.nav-bar {
+  background: var(--navy);
+  color: #fff;
+}
+
+.nav-bar .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #eef3fa;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 12px 15px;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+nav a:first-child {
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+nav a:hover {
+  background: var(--navy-2);
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.search-box input {
+  border: 0;
+  padding: 6px 10px;
+  font-size: 13px;
+  width: 190px;
+  color: var(--ink);
+}
+
+.search-box input:focus {
+  outline: none;
+}
+
+.search-box button {
+  border: 0;
+  background: var(--gold);
+  color: #111;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 7px 11px;
+  cursor: pointer;
+}
+
+/* Hírszalag */
+.ticker {
+  background: #fff8e6;
+  border-bottom: 1px solid #e6d39a;
+  font-size: 13px;
+}
+
+.ticker .wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 20px;
+}
+
+.ticker-tag {
+  background: var(--gold);
+  color: #111;
+  font-weight: 700;
+  font-size: 11px;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+/* Fő blokk */
+.main-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 22px;
+  padding: 24px 0;
+}
+
+.panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--navy);
+  padding: 20px;
+}
+
+.panel h2 {
+  margin: 0 0 14px;
+  font-family: "Source Serif 4", serif;
+  font-size: 20px;
+  color: var(--navy);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.lead-story .meta {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.lead-story h1 {
+  margin: 0 0 10px;
+  font-family: "Source Serif 4", serif;
+  font-size: 28px;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.lead-story p {
+  margin: 0 0 14px;
+  color: #334e68;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--navy);
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 9px 15px;
+  border: 0;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--navy-2);
+}
+
+/* Oldalsáv */
+.quick-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.quick-links li {
+  border-bottom: 1px solid var(--line);
+}
+
+.quick-links li:last-child {
+  border-bottom: 0;
+}
+
+.quick-links a {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 4px;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.quick-links a:hover {
+  color: var(--navy);
+  text-decoration: underline;
+}
+
+.duty-box {
+  margin-top: 16px;
+  background: var(--accent-bg);
+  border-left: 3px solid var(--navy);
+  padding: 12px 14px;
+  font-size: 13px;
+}
+
+/* Kártyasor */
+.section {
+  margin-bottom: 24px;
+}
+
+.cards-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 16px;
+}
+
+.card .cat {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--navy-2);
+  letter-spacing: 0.05em;
+}
+
+.card h3 {
+  margin: 6px 0 8px;
+  font-family: "Source Serif 4", serif;
+  font-size: 18px;
+}
+
+.card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* Google Forms beágyazás */
+.form-actions {
+  margin-bottom: 14px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.embed-frame {
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.embed-frame iframe {
+  width: 100%;
+  height: 920px;
+  border: 0;
+  display: block;
+}
+
+/* Rendfokozatok aloldal */
+.rank-group {
+  margin-bottom: 18px;
+}
+
+.rank-group-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
+
+.rank-group-head h2 {
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.rank-icon {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  background: var(--accent-bg);
+  border: 1px solid var(--line);
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.rank-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.rank-card {
+  width: 140px;
+  text-align: center;
+}
+
+.epaulette {
+  width: 106px;
+  height: auto;
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.rank-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* Lábléc */
+footer {
+  background: var(--navy);
+  color: #dce6f2;
+  border-top: 4px solid var(--gold);
+  padding: 28px 0;
+  margin-top: 28px;
+  font-size: 13px;
+}
+
+.foot-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 24px;
+}
+
+footer h4 {
+  margin: 0 0 10px;
+  color: #fff;
+  font-size: 14px;
+}
+
+footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+footer li {
+  margin-bottom: 6px;
+}
+
+footer a {
+  color: #dce6f2;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .main-grid,
+  .cards-3,
+  .foot-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-box {
+    display: none;
+  }
+
+  .identity > div {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
+.epaulette {
+  width: 106px;
+  height: 178px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 8px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--bg);
+}

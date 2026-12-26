@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ViseMTA Rendőrség — Hivatalos Portál</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="gov-bar">
+    <div class="wrap">
+      <span><strong>VISEMTA</strong> — Közbiztonsági és Rendvédelmi Tájékoztató Portál</span>
+      <span id="nowDate">2026. december 26.</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="wrap hdr-main">
+      <a class="identity" href="index.html">
+        <img
+          src="vcpd.jpeg"
+          alt="VCPD jelvény"
+          class="logo-img"
+          onerror="this.style.display='none'"
+        />
+        <div>
+          <div class="id-kicker">Hivatalos Frakcióoldal</div>
+          <div class="id-title">Vise City Rendőrség</div>
+          <div class="id-sub">Parancsnokság • Közrendvédelem • Tájékoztatás</div>
+        </div>
+      </a>
+      <div class="hotlines">
+        <div class="hotline">Segélyhívó <b>112</b></div>
+      </div>
+    </div>
+
+    <div class="nav-bar">
+      <div class="wrap">
+        <nav>
+          <a href="#kozlemenyek">Közlemények</a>
+          <a href="#szervezet">Szervezeti felépítés</a>
+          <a href="rendfokozatok.html">Rendfokozatok</a>
+          <a href="#felveteli">Felvételi jelentkezés</a>
+        </nav>
+        <form class="search-box" id="searchForm">
+          <input id="searchInput" type="search" placeholder="Keresés az osztályok között..." />
+          <button type="submit">Keresés</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <div class="ticker">
+    <div class="wrap">
+      <span class="ticker-tag">Közlemény</span>
+      <span>Jelentkezés 2027. január 10-ig — 1 hetes rendőrjárőr-képzés a PERSHING SQUARE Kapitányságon.</span>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <div class="main-grid">
+      <section class="panel lead-story" id="kozlemenyek">
+        <div class="meta">2026. december 26. • Határidő: 2027. január 10.</div>
+        <h1>Rendőrjárőr-képzés — Vise City Rendőrség</h1>
+        <p>
+          Jelentkezz a Vise City Rendőrségre a rendőrképző akadémia járőrképző tagozatába
+          (PERSHING SQUARE Kapitányság). A januárban induló 1 hetes képzés kiemelkedő fizetést,
+          karbantartott, használható szolgálati járműveket és lőfegyverképzést biztosít.
+        </p>
+        <a class="btn" href="#felveteli">Felvételi jelentkezés</a>
+
+        <figure style="margin: 18px 0 0; border: 1px solid var(--line); background: var(--bg);">
+          <img
+            src="toborzas.png"
+            alt="Rendőrjárőr-képzés toborzóplakát — jelentkezés 2027. január 10-ig"
+            style="display: block; width: 100%; max-height: 540px; object-fit: contain;"
+            onerror="this.parentElement.style.display='none'"
+          />
+        </figure>
+      </section>
+
+      <aside class="panel">
+        <h2>Gyorsmenü</h2>
+        <ul class="quick-links">
+          <li><a href="#szervezet">Szervezeti felépítés <span>›</span></a></li>
+          <li><a href="rendfokozatok.html">Rendfokozati táblázat <span>›</span></a></li>
+          <li><a href="#felveteli">Felvételi jelentkezés <span>›</span></a></li>
+        </ul>
+        <div class="duty-box">
+          <strong>Felvételi követelmények</strong><br />
+          • 18. életév megléte<br />
+          • Büntetlen előélet<br />
+          • Jogosítvány megléte<br />
+          <span style="display:block; margin-top:6px; color:var(--muted);">
+            Határidő: <b>2027. január 10.</b> (1 hetes képzés)
+          </span>
+        </div>
+      </aside>
+    </div>
+
+    <section class="section" id="szervezet">
+      <div class="panel">
+        <h2>Szervezeti felépítés</h2>
+        <div class="cards-3" id="newsCards">
+          <article class="card" data-search="legirendészeti főosztály helikopter légi támogatás felderítés">
+            <div class="cat">Főosztály</div>
+            <h3>Légirendészeti Főosztály</h3>
+            <p>Légi felderítés, üldözések támogatása, légi biztosítás és gyors átcsoportosítás.</p>
+          </article>
+          <article class="card" data-search="készenléti rendőrség kr tömegoszlatás biztosítás">
+            <div class="cat">Szolgálati ág</div>
+            <h3>Készenléti Rendőrség</h3>
+            <p>Kiemelt rendezvények biztosítása, közrendfenntartás és megerősített járőrerők.</p>
+          </article>
+          <article class="card" data-search="mekta mélységi ellenőrzési közterületi támogató alegység">
+            <div class="cat">Alegység</div>
+            <h3>MEKTA</h3>
+            <p>Mélységi Ellenőrzési és Közterületi Támogató Alegység — fokozott ellenőrzések és bevetési támogatás.</p>
+          </article>
+          <article class="card" data-search="civil rendészet rejtett fedett megfigyelés">
+            <div class="cat">Szakterület</div>
+            <h3>Civil Rendészet</h3>
+            <p>Jelöletlen járműves megfigyelés, bűnmegelőzési és közlekedési visszásságok feltárása.</p>
+          </article>
+          <article class="card" data-search="fbo kiképzés kadét oktatás vizsga alosztály">
+            <div class="cat">Kiképzés</div>
+            <h3>FBO</h3>
+            <p>Kiképzési alegység — kadétok oktatása, alapvizsgák, gyakorlatok és felkészítés a szakterületekre.</p>
+          </article>
+          <article class="card" data-search="kro közlekedésrendészeti főosztály traffipax baleset">
+            <div class="cat">Főosztály</div>
+            <h3>KRO — Közlekedésrendészeti Főosztály</h3>
+            <p>Sebesség- és műszaki ellenőrzés, forgalomirányítás, konvojkísérés és baleseti helyszínelés.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="felveteli">
+      <div class="panel">
+        <h2>Felvételi jelentkezés</h2>
+        <p style="margin:0 0 14px; color:var(--muted); font-size:14px;">
+          A jelentkezési lap közvetlenül a Google Űrlapon keresztül tölthető ki.
+        </p>
+
+        <div class="form-actions">
+          <a
+            class="btn"
+            href="https://forms.gle/sUmJTviSCFfuBjz7A"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Megnyitás új lapon
+          </a>
+        </div>
+
+        <div class="embed-frame">
+          <iframe
+            src="https://forms.gle/sUmJTviSCFfuBjz7A?embedded=true"
+            marginheight="0"
+            marginwidth="0"
+            loading="lazy"
+            title="Vise City Rendőrség — Felvételi jelentkezés"
+          >
+            Betöltés…
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div>
+        <h4>Vise City Rendőrség</h4>
+        <p>Közösségi szerepjáték-portál. Nem minősül hivatalos állami szervnek.</p>
+      </div>
+      <div>
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="#kozlemenyek">Közlemények</a></li>
+          <li><a href="#szervezet">Szervezeti felépítés</a></li>
+          <li><a href="rendfokozatok.html">Rendfokozatok</a></li>
+          <li><a href="#felveteli">Felvételi jelentkezés</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kapcsolat</h4>
+        <ul>
+          <li>Csatorna: ViseMTA Discord</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const d = new Date();
+    document.getElementById("nowDate").textContent =
+      d.toLocaleDateString("hu-HU", { year: "numeric", month: "long", day: "numeric" });
+
+    const searchForm = document.getElementById("searchForm");
+    const searchInput = document.getElementById("searchInput");
+    const cards = [...document.querySelectorAll("#newsCards .card")];
+
+    const runSearch = () => {
+      const q = searchInput.value.trim().toLowerCase();
+      cards.forEach(c => {
+        const hay = (c.textContent + " " + (c.dataset.search || "")).toLowerCase();
+        c.style.display = !q || hay.includes(q) ? "" : "none";
+      });
+    };
+    searchForm.addEventListener("submit", e => { e.preventDefault(); runSearch(); });
+    searchInput.addEventListener("input", runSearch);
+  </script>
+</body>
+</html>

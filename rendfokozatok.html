@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rendfokozatok — ViseMTA Rendőrség</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="gov-bar">
+    <div class="wrap">
+      <span><strong>VISEMTA</strong> — Közbiztonsági és Rendvédelmi Tájékoztató Portál</span>
+      <span id="nowDate">2026. december 26.</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="wrap hdr-main">
+      <a class="identity" href="index.html">
+        <img
+          src="vcpd.jpeg"
+          alt="VCPD jelvény"
+          class="logo-img"
+          onerror="this.style.display='none'"
+        />
+        <div>
+          <div class="id-kicker">Hivatalos Frakcióoldal</div>
+          <div class="id-title">ViseMTA Rendőrség</div>
+          <div class="id-sub">Parancsnokság • Közrendvédelem • Tájékoztatás</div>
+        </div>
+      </a>
+      <div class="hotlines">
+        <div class="hotline">Segélyhívó <b>107 / 112</b></div>
+        <div class="hotline">Ügyeletes tiszt <b>r. Hadnagy</b></div>
+      </div>
+    </div>
+
+    <div class="nav-bar">
+      <div class="wrap">
+        <nav>
+          <a href="index.html#kozlemenyek">Közlemények</a>
+          <a href="index.html#szervezet">Szervezeti felépítés</a>
+          <a href="rendfokozatok.html">Rendfokozatok</a>
+          <a href="index.html#felveteli">Felvételi jelentkezés</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" style="padding-top: 24px;">
+    <section class="panel" style="margin-bottom: 22px;">
+      <div class="lead-story">
+        <div class="meta">Állományi tájékoztató • Jelvényrendszer</div>
+        <h1 style="margin-bottom: 8px;">Rendfokozatok</h1>
+        <p style="margin: 0;">
+          A magyar rendőrségi mintát követő állománycsoportok és váll-lapos jelzések áttekintése.
+        </p>
+      </div>
+    </section>
+
+    <div id="ranksRoot"></div>
+  </main>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div>
+        <h4>ViseMTA Rendőrség</h4>
+        <p>Közösségi szerepjáték-portál. Nem minősül hivatalos állami szervnek.</p>
+      </div>
+      <div>
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="index.html#kozlemenyek">Közlemények</a></li>
+          <li><a href="index.html#szervezet">Szervezeti felépítés</a></li>
+          <li><a href="rendfokozatok.html">Rendfokozatok</a></li>
+          <li><a href="index.html#felveteli">Felvételi jelentkezés</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kapcsolat</h4>
+        <ul>
+          <li>Ügyelet: r. Hadnagy</li>
+          <li>Csatorna: ViseMTA Discord</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const d = new Date();
+    document.getElementById("nowDate").textContent =
+      d.toLocaleDateString("hu-HU", { year: "numeric", month: "long", day: "numeric" });
+
+    const GROUPS = [
+      {
+        title: "Tiszthelyettesek",
+        ranks: [
+          { name: "Őrmester", file: "ormester.webp" },
+          { name: "Törzsőrmester", file: "torzsormester.webp" },
+          { name: "Főtörzsőrmester", file: "fotorzsormester.webp" }
+        ]
+      },
+      {
+        title: "Zászlósok",
+        ranks: [
+          { name: "Zászlós", file: "zaszlos.webp" },
+          { name: "Törzszászlós", file: "torzszaszlos.webp" },
+          { name: "Főtörzszászlós", file: "fotorzszaszlos.webp" }
+        ]
+      },
+      {
+        title: "Tisztek",
+        ranks: [
+          { name: "Hadnagy", file: "hadnagy.webp" },
+          { name: "Főhadnagy", file: "fohadnagy.webp" },
+          { name: "Százados", file: "szazados.webp" }
+        ]
+      },
+      {
+        title: "Főtisztek",
+        ranks: [
+          { name: "Őrnagy", file: "ornagy.webp" },
+          { name: "Alezredes", file: "alezredes.webp" },
+          { name: "Ezredes", file: "ezredes.webp" }
+        ]
+      },
+      {
+        title: "Tábornokok",
+        ranks: [
+          { name: "Dandártábornok", file: "dandar.webp" },
+          { name: "Vezérőrnagy", file: "vezer.webp" },
+          { name: "Altábornagy", file: "altabornagy.webp" }
+        ]
+      }
+    ];
+
+    const root = document.getElementById("ranksRoot");
+    root.innerHTML = GROUPS.map(g => `
+      <section class="panel rank-group">
+        <div class="rank-group-head">
+          <span class="rank-icon" aria-hidden="true">◈</span>
+          <h2>${g.title}</h2>
+        </div>
+        <div class="rank-cards">
+          ${g.ranks.map(r => `
+            <article class="rank-card">
+              <img
+                src="${r.file}"
+                alt="${r.name} váll-lap"
+                class="epaulette"
+                loading="lazy"
+                onerror="this.style.opacity='0.25'"
+              />
+              <div class="rank-name">${r.name}</div>
+            </article>
+          `).join("")}
+        </div>
+      </section>
+    `).join("");
+  </script>
+</body>
+</html>
